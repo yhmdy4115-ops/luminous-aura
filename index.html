@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Luminous Aura | مستحضرات تجميل فاخرة</title>
+    <meta name="description" content="اكتشفي جمالك مع تشكيلتنا الفاخرة من مستحضرات العناية بالبشرة المصممة خصيصاً لك.">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Outfit:wght@100..900&family=Amiri:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
+    
+    <!-- Google Analytics (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-NW7SQ22G93"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+
+      gtag('config', 'G-NW7SQ22G93');
+    </script>
+    
+    <link rel="stylesheet" href="index.css">
+    
+    <style>
+        /* Specific override for Arabic fonts */
+        body {
+            font-family: 'Outfit', 'Amiri', serif;
+        }
+        h1, h2, h3, h4 {
+            font-family: 'Playfair Display', 'Amiri', serif;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-content container">
+            <h1>Luminous Aura</h1>
+            <p>جمال يشرق من الداخل. اكتشفي مجموعتنا المختارة من مستحضرات العناية الفائقة بالبشرة.</p>
+            <a href="#collection" class="btn-details" style="padding: 15px 40px; font-size: 1.1rem;">تسوقي الآن</a>
+        </div>
+    </section>
+
+    <!-- Collection Section -->
+    <section class="collection" id="collection">
+        <div class="container">
+            <div class="section-title">
+                <h2>مجموعتنا المختارة</h2>
+            </div>
+            
+            <div class="product-grid" id="productGrid">
+                <!-- Cards will be injected by JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Modal for Details -->
+    <div class="modal" id="productModal">
+        <div class="modal-content">
+            <span class="modal-close" id="closeModal">&times;</span>
+            <div class="modal-right"> <!-- Right side because of RTL -->
+                <span class="modal-subtitle" id="mCategory">العناية بالبشرة</span>
+                <h3 class="modal-title" id="mTitle">اسم المنتج</h3>
+                
+                <div class="modal-section">
+                    <h4>نبذة عن المنتج</h4>
+                    <p id="mDesc">هنا يوضع وصف المنتج بالتفصيل.</p>
+                </div>
+                
+                <div class="modal-section">
+                    <h4>الوظيفة والفوائد</h4>
+                    <p id="mFunction">فوائد المنتج وكيفية استخدامه.</p>
+                </div>
+                
+                <div class="modal-section">
+                    <h4>المكونات الأساسية</h4>
+                    <div class="ingredient-list" id="mIngredients">
+                        <!-- Ingredients tags -->
+                    </div>
+                </div>
+
+                <button class="btn-details" style="width: 100%;">أضيفي للسلة</button>
+            </div>
+            <div class="modal-left">
+                <img src="" alt="Product Image" id="mImage">
+            </div>
+        </div>
+    </div>
+
+    <script src="index.js"></script>
+</body>
+</html>
